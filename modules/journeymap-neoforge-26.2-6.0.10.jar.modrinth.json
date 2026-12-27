@@ -1,0 +1,37 @@
+{
+  "game_versions": [
+    "26.2"
+  ],
+  "loaders": [
+    "neoforge"
+  ],
+  "environment": "client_or_server_prefers_both",
+  "id": "S0bNIQSq",
+  "project_id": "lfHFW1mp",
+  "author_id": "kYOHYSUU",
+  "featured": false,
+  "name": "journeymap-26.2-6.0.10+neoforge",
+  "version_number": "26.2-6.0.10+neoforge",
+  "changelog": "<!--\n  ~ JourneyMap Mod <journeymap.info> for Minecraft\n  ~ Copyright (c) 2011-2018  Techbrew Interactive, LLC.  All Rights Reserved.\n  -->\n\n<h1>JourneyMap 26.2-6.0.10 for Minecraft 26.2</h1>\n<p><strong>Requirements:</strong></p>\n<ul>\n    <li>Java 25</li>\n    <li>Minecraft 26.2</li>\n    <li>NeoForge 26.2.0.0-beta</li>\n</ul>\n<p><strong>General Information:</strong></p>\n<ul>\n    <li>See <a href=\"http://journeymap.info/\">http://journeymap.info</a> for information about how to install and use\n        this mod, rules about inclusion in modpacks, translation, etc.\n    </li>\n    <li>See <a href=\"http://journeymap.info/Support\">http://journeymap.info</a>&nbsp;for information on getting\n        technical support.\n    </li>\n    <li>Implements <a href=\"https://github.com/TeamJM/journeymap-api\">JourneyMap API v26.2-2.0.0</a></li>\n</ul>\n<p><strong>CHANGELOG (2026-10-03-17:44:37):</strong></p>\n\n<p>New in 26.2-6.0.10</p>\n<ul>\n    <li>Fixed: Sky Structures skyblock worlds mapping invisible terrain as black.</li>\n    <li>Fixed: Waypoint icons from high resolution resource packs drawing oversized.</li>\n    <li>Fixed: Automap ignoring the Ignore Heightmaps option.</li>\n    <li>Fixed: Legacy icons showing whole skin textures for mobs like Minecolonies custom visitors.</li>\n    <li>Fixed: Minimap entity icons drawing a see-through square border with Gnetum.</li>\n</ul>\n",
+  "changelog_url": null,
+  "date_published": "2026-10-03T17:47:32.829147Z",
+  "downloads": 4658,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+    {
+      "id": "BTHkRmLe",
+      "hashes": {
+        "sha512": "d2a2245ff57bea0778db27b631e58c3363d3233f9dd6e1e4b60115e9c401a01ba733d6942764067a0c6c6cbfb76217f24dcf855651f5716667e3b189f42cfed8",
+        "sha1": "42e8564ab22fb4c11cdb391b7d4c4041e8076f8f"
+      },
+      "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/S0bNIQSq/journeymap-neoforge-26.2-6.0.10.jar",
+      "filename": "journeymap-neoforge-26.2-6.0.10.jar",
+      "primary": true,
+      "size": 4349252,
+      "file_type": null
+    }
+  ],
+  "dependencies": []
+}
