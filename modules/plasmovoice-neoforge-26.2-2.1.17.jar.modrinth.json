@@ -1,0 +1,37 @@
+{
+  "game_versions": [
+    "26.2"
+  ],
+  "loaders": [
+    "neoforge"
+  ],
+  "environment": "client_and_server",
+  "id": "QqZ4grre",
+  "project_id": "1bZhdhsH",
+  "author_id": "7K2sAXSq",
+  "featured": false,
+  "name": "[NeoForge 26.2] Plasmo Voice 2.1.17",
+  "version_number": "neoforge-26.2-2.1.17",
+  "changelog": "### Client\n- Fixed game not closing properly and crashing when closing the game with ReplayMod recording running. [#539](https://github.com/plasmoapp/plasmo-voice/issues/539)\n\n### Server\n- Update checker will no longer suggest an update when none of the newer versions have a changelog.\n",
+  "changelog_url": null,
+  "date_published": "2026-09-15T20:50:48.72991Z",
+  "downloads": 684,
+  "version_type": "release",
+  "status": "listed",
+  "requested_status": null,
+  "files": [
+    {
+      "id": "Sk6VcC4d",
+      "hashes": {
+        "sha512": "6db001b584bad981985673e9596c3de25326147d751d2d9b401c755e4ea024af03db562a495ba5c8b6a1c20087b491b6e7ebd9a43500175df97f82317eaf9d5d",
+        "sha1": "6f7d8ea696cc5fdbd22cae9bc437701733b32ed7"
+      },
+      "url": "https://cdn.modrinth.com/data/1bZhdhsH/versions/QqZ4grre/plasmovoice-neoforge-26.2-2.1.17.jar",
+      "filename": "plasmovoice-neoforge-26.2-2.1.17.jar",
+      "primary": true,
+      "size": 12220926,
+      "file_type": null
+    }
+  ],
+  "dependencies": []
+}
