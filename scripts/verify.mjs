@@ -94,7 +94,8 @@ for (const prefix of ['fabric-api-', 'sodium-', 'iris-', 'koreanify-', 'morecull
 }
 const paths = pathsByServer.get(server.id)
 const modNames = [...paths].filter(destination => destination.startsWith('mods/'))
-assert.equal(modNames.some(name => /journeymap|xaero|voxelmap/i.test(name)), false, 'Minimap must not be installed')
+assert.ok(modNames.includes('mods/journeymap-neoforge-26.2-6.0.10.jar'), 'Required Diamond minimap missing')
+assert.ok(modNames.includes('mods/plasmovoice-neoforge-26.2-2.1.17.jar'), 'Required Diamond voice chat missing')
 for (const prefix of ['donation-', 'sophisticatedbackpacks-', 'sophisticatedcore-', 'sodium-', 'iris-', 'koreanify-']) {
     assert.ok(modNames.some(name => path.basename(name).startsWith(prefix)), `Required mod missing: ${prefix}`)
 }
